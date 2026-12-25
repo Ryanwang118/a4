@@ -1,0 +1,10 @@
+{
+  "name": "作業合併工具",
+  "short_name": "合併A4",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f2",
+  "theme_color": "#2e7d32",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
